@@ -198,6 +198,15 @@ main {
   letter-spacing: 0.12em;
 }
 
+/* ロゴ左の円形マーク（金地ロゴの中央を丸く切り抜いたもの） */
+.logo-mark {
+  align-self: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-right: 2px;
+}
+
 /* 屋号の読み仮名。ロゴより一段小さく、控えめな色で添える */
 .logo-reading {
   font-size: 0.7rem;

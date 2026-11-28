@@ -19,6 +19,7 @@ export default function Header() {
     <header className="site-header">
       <div className="container container--wide header-inner">
         <Link href="/" className="logo" onClick={close}>
+          <img className="logo-mark" src="/images/logo-mark.png" alt="" width="40" height="40" />
           {SITE.logoText}
           {/* 屋号の読み仮名。漢字二文字の店名だけでは読めないため小さく添える */}
           {SITE.logoReading && <span className="logo-reading">{SITE.logoReading}</span>}
