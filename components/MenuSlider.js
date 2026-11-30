@@ -53,6 +53,12 @@ export default function MenuSlider({ kind, label }) {
             >
               <img src={s.src} alt={s.alt} loading="lazy" decoding="async" />
             </button>
+            {s.name && (
+              <p className="menu-slider-cap">
+                <span className="menu-slider-cap-kind">{s.cap}</span>
+                <span className="menu-slider-cap-name">{s.name}</span>
+              </p>
+            )}
           </li>
         ))}
       </ul>
@@ -99,6 +105,12 @@ export default function MenuSlider({ kind, label }) {
             alt={slides[openIndex].alt}
             onClick={(e) => e.stopPropagation()}
           />
+          {slides[openIndex].name && (
+            <p className="menu-lightbox-cap" onClick={(e) => e.stopPropagation()}>
+              <span className="menu-slider-cap-kind">{slides[openIndex].cap}</span>
+              <span className="menu-slider-cap-name">{slides[openIndex].name}</span>
+            </p>
+          )}
           {slides.length > 1 && (
             <button
               type="button"
