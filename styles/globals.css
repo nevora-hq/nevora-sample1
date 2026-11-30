@@ -3353,17 +3353,24 @@ h4.drink-group-title {
   z-index: 3;
   transform: translateX(-50%);
   width: max-content; /* left:50% による幅の縮みを防ぐ */
-  max-width: 94%;
+  max-width: 96%;
   white-space: pre-line; /* 料理名中の改行記号を2行表示に使う */
-  padding: 5px 12px;
+  padding: 5px 8px;
   background: rgba(42, 26, 14, 0.82);
   color: #fff;
-  font-size: 0.7rem;
-  letter-spacing: 0.18em;
-  line-height: 1.5;
+  font-size: 0.62rem;
+  line-height: 1.7;
   text-align: center;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.03em;
   pointer-events: none;
+}
+
+@media (min-width: 701px) {
+  .photo-carousel-cap {
+    font-size: 0.74rem;
+    letter-spacing: 0.06em;
+    padding: 6px 14px;
+  }
 }
 
 .photo-carousel-dots {
