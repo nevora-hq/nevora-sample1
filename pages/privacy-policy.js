@@ -52,7 +52,6 @@ export default function PrivacyPolicy() {
           <>
             <br />
             電話：{company.tel}
-            {company.businessHours && `（${company.businessHours}）`}
           </>
         )}
       </p>

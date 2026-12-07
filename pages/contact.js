@@ -54,9 +54,6 @@ export default function Contact({ jsonLd }) {
             <li>
               <span className="contact-list-label">電話</span>
               {href ? <a href={href}>{company.tel}</a> : company.tel}
-              {company.businessHours && (
-                <span className="contact-list-note">（受付：{company.businessHours}）</span>
-              )}
             </li>
           )}
           {company.closedDays && (
